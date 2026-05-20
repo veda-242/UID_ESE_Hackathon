@@ -1,0 +1,175 @@
+<!doctype html>
+
+<head>
+<title> Events page </title>
+
+<meta charset = "UTF-8">
+<meta name="viewport" content="width=device-width, inital-scale=1.0">
+<title>Tech Nova 2026 - Events Page </title>
+<link rel="stylesheet" href="style.css">
+<script src="script2.js"></script>
+</head>
+
+<body>
+
+<Header>
+<h1>Tech Nova 2026 - Events Page </h1>
+<nav>
+<a href="index.html">Home page</a>
+<a href="events.html">Events</a>
+<a href="feedback.html">Feedback form</a>
+</nav>
+<button id="themeBtn"> Dark Theme </button>
+</Header>
+
+<div class = "container">
+
+<h3> Events Details </h3>
+
+<table>
+<tr>
+<th>Event ID</th>
+<th>Event Name</th>
+<th>Category</th>
+<th>Date</th>
+<th>Time</th>
+<th>Venue</th>
+<th>Fee</th>
+<th>Status</th>
+<th>Tech Details</th>
+</tr>
+
+<tr>
+<td>102B</td>
+<td>AI Innovation Summit</td>
+<td>Artificial Intelligence</td>
+<td>15TH JUNE 2026</td>
+<td>11:30 AM - 2:00 PM</td>
+<td>Hall A</td>
+<td>1500.00 rupees</td>
+<td>Open</td>
+<td>Topics include Machine Learning, Neural Networks, NLP, and AI Ethics.</td>
+</tr>
+
+<tr>
+<td>103C</td>
+<td>Code Masters Workshop</td>
+<td>Advanced Programming</td>
+<td>20TH JULY 2026</td>
+<td>05:00 PM - 8:00 PM</td>
+<td>Auditorium 2</td>
+<td>2000.00 rupees</td>
+<td>Closed</td>
+<td>Hands-on sessions on Data Structures, Algorithms, Python, and C++ optimization.</td>
+</tr>
+
+<tr>
+<td>104D</td>
+<td>Cloud Connect Expo</td>
+<td>Cloud Computing</td>
+<td>08TH AUGUST 2026</td>
+<td>02:00 PM - 8:00 PM</td>
+<td>Gallery Hall</td>
+<td>1800.00 rupees</td>
+<td>Open</td>
+<td>Explore AWS, Microsoft Azure, and serverless architecture.</td>
+</tr>
+
+<tr>
+<td>105E</td>
+<td> Cyber Shield Conference</td>
+<td>Cybersecurity</td>
+<td>18TH SEPTEMBER 2026</td>
+<td>09:30 AM - 11:30 AM</td>
+<td>Conference Room 1</td>
+<td>1000.00 rupees</td>
+<td>Open</td>
+<td>Includes ethical hacking, ransomware defense, and zero trust security.</td>
+</tr>
+
+<tr>
+<td>106F</td>
+<td>Vision Tech Arena</td>
+<td>Computer Vision</td>
+<td>25TH OCTOBER 2026</td>
+<td>06:30 PM</td>
+<td>Venue X</td>
+<td>2500.00 rupees</td>
+<td>Open</td>
+<td>Focus on Image Processing, Object Detection, Facial Recognition, and OpenCV projects.</td>
+</tr>
+</table>
+
+<br>
+
+<h3> Student registration form </h3>
+<form id = "registration-form">
+
+<br>
+
+<label>Student First name:</label>
+<input type="text" id="name"><br>
+
+
+
+<label>Student Last name:</label>
+<input type="text" id="lname"><br>
+
+
+<label>Student Registration No:</label>
+<input type="text" id="regNo"><br>
+
+<label>Student Email ID:</label>
+<input type="email" id="eid"><br>
+
+<label>Choose event category: </label>
+<select id="eventcategory">
+<option value = ""> ---Select--- </option>
+<option value="Artifical Intelligence">Artifical Intelligence</option>
+<option value="Advanced Programming">Advanced Programming</option>
+<option value="Computer Vision">Computer Vision</option>
+<option value="Cloud Computing">Cloud Computing</option>
+<option value = "Cybersecurity">Cybersecurity</option>
+</select>
+
+<br>
+
+<label>Choose event: </label>
+<select id="eventname">
+<option value = ""> ---Select--- </option>
+<option>AI Innovation Summit</option>
+<option>Code Masters Workshop</option>
+<option>Cloud Connect Expo</option>
+<option>Cyber Shield Conference</option>
+<option>Vision Tech Arena</option>
+</select>
+
+
+<br> 
+
+<label>Choose participation type: </label>
+<select id="participationtype">
+<option value = ""> ---Select--- </option> 
+<option value="Individual">Individual</option>
+<option value="Team">Team</option>
+</select>
+
+<br> 
+
+<label> Team Name: </label>
+<input type = "text" id = "teamname"><br>
+
+
+<label> Team size: </label>
+<input type = "number" id = "teamsize" min = "2" max = "4"><br>
+
+<input type = "submit">
+
+
+</form>
+</div>
+
+<Script src="script2.js"></Script>
+
+</body>
+</html>

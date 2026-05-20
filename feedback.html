@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+    <meta charset = "UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1.0">
+    <title>Feedback form site: </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <Header>
+        <h1>Feedback forum: </h1>
+        <nav>
+            <a href="index.html">Home page</a>
+            <a href="events.html">Events</a>
+            <a href="feedback.html">Feedback form</a>
+        </nav>
+   
+    </Header>
+<div class="container" >
+<div class="card">
+    <form class="feedform">
+<label for="fname"> Enter the name of the Student: </label>
+<input type="text" id="fname" required><br>
+<label for="reg1"> Enter your registration number:</label>
+<input type="text" id="reg1" required><br>
+<label for="events"><h3>Select the events attended: </h3></label>
+<input type="checkbox" id="event1" name="event">
+  <label for="event1"> Hackathon </label><br>
+  <input type="checkbox" id="event2" name="event">
+  <label for="event2">Tech talk</label><br>
+  <input type="checkbox" id="event2" name="event">
+   <label for="event3"> Ideathon</label><br>
+  <input type="checkbox" id="event3" name="event">
+  <label for="event4">Cyber security</label><br>
+  <input type="checkbox" id="event4" name="event">
+   <label for="event5"> Hacker Hormony</label><br>
+  <input type="checkbox" id="event5" name="event">
+   <label for="event6"> Titan tech </label><br>
+  <input type="checkbox" id="event6" name="event">
+  <br>
+
+  <label for="rate1"><h3>Give your ratings: </h3> </label>
+  <input type="number" min="0" max="10" required><br>
+
+  <label for="comment1"><h3>Leave a comment here: </h3> </label>
+  <textarea id="comment1" minlength="20"></textarea> <br>
+
+  <button onclick="validateForm()"> Submit</button>
+  <button onclick="resetForm()">Reset</button>
+   
+    </form>
+
+    <div id="feed_summary"></div>
+</div>
+</div>
+
+<script src="script2.js"></script>
+</body>
+</html>
